@@ -1,0 +1,980 @@
+2026-06-18 02:30:02,350 INFO Starting with 0 accepted rows
+2026-06-18 02:30:07,228 INFO Searching query='taxidermy' page=1
+2026-06-18 02:30:09,465 INFO Found 0 fresh candidate listings
+2026-06-18 02:30:09,465 INFO Searching query='taxidermy' page=2
+2026-06-18 02:30:14,491 INFO Found 237 fresh candidate listings
+2026-06-18 02:30:18,349 INFO Accepted 1/5: https://www.ebay.com/itm/406944268782
+2026-06-18 02:30:23,854 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/168420358822
+2026-06-18 02:30:27,302 INFO Accepted 2/5: https://www.ebay.com/itm/168275065805
+2026-06-18 02:30:31,443 INFO Accepted 3/5: https://www.ebay.com/itm/168441276319
+2026-06-18 02:30:36,952 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/227374441386
+2026-06-18 02:30:41,019 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/227184577329
+2026-06-18 02:30:43,717 INFO Accepted 4/5: https://www.ebay.com/itm/157547353958
+2026-06-18 02:30:47,520 INFO Accepted 5/5: https://www.ebay.com/itm/146812758295
+2026-06-18 02:30:48,372 INFO Wrote 5 validated rows to output/sample_ebay_taxidermy.xlsx
+2026-06-18 02:31:41,933 INFO Starting with 5 accepted rows
+2026-06-18 02:31:42,827 INFO Searching query='taxidermy' page=1
+2026-06-18 02:31:45,330 INFO Found 0 fresh candidate listings
+2026-06-18 02:31:45,330 INFO Searching query='taxidermy' page=2
+2026-06-18 02:31:50,828 INFO Found 233 fresh candidate listings
+2026-06-18 02:31:54,319 INFO Accepted 6/500: https://www.ebay.com/itm/287237376118
+2026-06-18 02:31:59,453 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/168420358822
+2026-06-18 02:32:03,537 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/227374441386
+2026-06-18 02:32:07,072 INFO Accepted 7/500: https://www.ebay.com/itm/155432154170
+2026-06-18 02:32:10,899 INFO Accepted 8/500: https://www.ebay.com/itm/287084931532
+2026-06-18 02:32:16,370 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/187908482059
+2026-06-18 02:32:19,329 INFO Accepted 9/500: https://www.ebay.com/itm/377196145634
+2026-06-18 02:32:24,287 INFO Accepted 10/500: https://www.ebay.com/itm/352353016153
+2026-06-18 02:32:28,346 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/167902444686
+2026-06-18 02:32:31,506 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/325622474095
+2026-06-18 02:32:35,934 INFO Accepted 11/500: https://www.ebay.com/itm/154504514846
+2026-06-18 02:32:40,810 INFO Accepted 12/500: https://www.ebay.com/itm/168303358179
+2026-06-18 02:32:46,127 INFO Accepted 13/500: https://www.ebay.com/itm/168331829400
+2026-06-18 02:32:49,673 INFO Accepted 14/500: https://www.ebay.com/itm/358569314068
+2026-06-18 02:32:55,176 INFO Accepted 15/500: https://www.ebay.com/itm/365606095541
+2026-06-18 02:32:59,753 INFO Accepted 16/500: https://www.ebay.com/itm/377079054861
+2026-06-18 02:33:05,057 INFO Accepted 17/500: https://www.ebay.com/itm/166780652209
+2026-06-18 02:33:09,663 INFO Accepted 18/500: https://www.ebay.com/itm/376834073520
+2026-06-18 02:33:13,223 INFO Accepted 19/500: https://www.ebay.com/itm/377156853302
+2026-06-18 02:33:18,258 INFO Accepted 20/500: https://www.ebay.com/itm/406575704649
+2026-06-18 02:33:23,144 INFO Accepted 21/500: https://www.ebay.com/itm/376826120328
+2026-06-18 02:33:27,911 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/227184577329
+2026-06-18 02:33:30,972 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/286407008686
+2026-06-18 02:33:34,578 INFO Accepted 22/500: https://www.ebay.com/itm/376852854110
+2026-06-18 02:33:38,611 INFO Accepted 23/500: https://www.ebay.com/itm/157856635280
+2026-06-18 02:33:42,656 INFO Accepted 24/500: https://www.ebay.com/itm/157832164543
+2026-06-18 02:33:46,678 INFO Accepted 25/500: https://www.ebay.com/itm/168331838740
+2026-06-18 02:33:51,729 INFO Accepted 26/500: https://www.ebay.com/itm/376872597051
+2026-06-18 02:33:56,071 INFO Accepted 27/500: https://www.ebay.com/itm/156345163131
+2026-06-18 02:33:59,519 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/267571253790
+2026-06-18 02:34:04,051 INFO Accepted 28/500: https://www.ebay.com/itm/188068476031
+2026-06-18 02:34:09,098 INFO Accepted 29/500: https://www.ebay.com/itm/404031434336
+2026-06-18 02:34:14,470 INFO Accepted 30/500: https://www.ebay.com/itm/157612485701
+2026-06-18 02:34:18,078 INFO Accepted 31/500: https://www.ebay.com/itm/318117887416
+2026-06-18 02:34:23,128 INFO Accepted 32/500: https://www.ebay.com/itm/157856628228
+2026-06-18 02:34:28,155 INFO Accepted 33/500: https://www.ebay.com/itm/157708609496
+2026-06-18 02:34:32,723 INFO Accepted 34/500: https://www.ebay.com/itm/156474015285
+2026-06-18 02:34:36,915 INFO Accepted 35/500: https://www.ebay.com/itm/376931006479
+2026-06-18 02:34:41,869 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/157728043617
+2026-06-18 02:34:45,311 INFO Accepted 36/500: https://www.ebay.com/itm/317929476290
+2026-06-18 02:34:50,341 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/167810742008
+2026-06-18 02:34:54,237 INFO Accepted 37/500: https://www.ebay.com/itm/377046830074
+2026-06-18 02:34:58,422 INFO Accepted 38/500: https://www.ebay.com/itm/157396512060
+2026-06-18 02:35:03,054 INFO Accepted 39/500: https://www.ebay.com/itm/315439492911
+2026-06-18 02:35:06,337 INFO Accepted 40/500: https://www.ebay.com/itm/267628288189
+2026-06-18 02:35:10,193 INFO Accepted 41/500: https://www.ebay.com/splashui/challenge
+2026-06-18 02:35:14,312 INFO Skipped missing description: https://www.ebay.com/itm/404269899517
+2026-06-18 02:35:17,171 INFO Accepted 42/500: https://www.ebay.com/itm/156986283191
+2026-06-18 02:35:21,032 INFO Accepted 43/500: https://www.ebay.com/itm/156491919860
+2026-06-18 02:35:25,260 INFO Accepted 44/500: https://www.ebay.com/itm/264266473735
+2026-06-18 02:35:29,852 INFO Accepted 45/500: https://www.ebay.com/itm/188362364910
+2026-06-18 02:35:34,744 INFO Accepted 46/500: https://www.ebay.com/itm/157939547432
+2026-06-18 02:35:39,334 INFO Accepted 47/500: https://www.ebay.com/itm/147303439608
+2026-06-18 02:35:44,148 INFO Accepted 48/500: https://www.ebay.com/itm/205371729600
+2026-06-18 02:35:48,678 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/405844923738
+2026-06-18 02:35:53,204 INFO Accepted 49/500: https://www.ebay.com/itm/177552262245
+2026-06-18 02:35:57,331 INFO Accepted 50/500: https://www.ebay.com/itm/168168438399
+2026-06-18 02:36:02,542 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/227138245863
+2026-06-18 02:36:06,602 INFO Accepted 51/500: https://www.ebay.com/itm/167595631091
+2026-06-18 02:36:12,128 INFO Accepted 52/500: https://www.ebay.com/itm/405848102612
+2026-06-18 02:36:17,344 INFO Accepted 53/500: https://www.ebay.com/itm/166290628584
+2026-06-18 02:36:22,211 INFO Accepted 54/500: https://www.ebay.com/itm/168382414937
+2026-06-18 02:36:26,650 INFO Accepted 55/500: https://www.ebay.com/itm/156986283135
+2026-06-18 02:36:31,860 INFO Accepted 56/500: https://www.ebay.com/itm/326289761036
+2026-06-18 02:36:36,460 INFO Accepted 57/500: https://www.ebay.com/itm/177812702290
+2026-06-18 02:36:40,523 INFO Accepted 58/500: https://www.ebay.com/itm/306964085568
+2026-06-18 02:36:45,633 INFO Accepted 59/500: https://www.ebay.com/itm/198337403181
+2026-06-18 02:36:50,658 INFO Accepted 60/500: https://www.ebay.com/itm/405096261167
+2026-06-18 02:36:54,833 INFO Accepted 61/500: https://www.ebay.com/itm/165260453897
+2026-06-18 02:36:59,501 INFO Skipped unavailable listing: https://www.ebay.com/itm/157394223089
+2026-06-18 02:37:02,836 INFO Accepted 62/500: https://www.ebay.com/itm/376843422172
+2026-06-18 02:37:06,733 INFO Accepted 63/500: https://www.ebay.com/itm/298362124440
+2026-06-18 02:37:10,750 INFO Accepted 64/500: https://www.ebay.com/itm/157339271679
+2026-06-18 02:37:16,027 INFO Accepted 65/500: https://www.ebay.com/itm/376934710186
+2026-06-18 02:37:21,491 INFO Accepted 66/500: https://www.ebay.com/itm/405309980521
+2026-06-18 02:37:26,735 INFO Accepted 67/500: https://www.ebay.com/itm/156252246200
+2026-06-18 02:37:32,082 INFO Accepted 68/500: https://www.ebay.com/itm/365310172652
+2026-06-18 02:37:36,600 INFO Accepted 69/500: https://www.ebay.com/itm/327116802715
+2026-06-18 02:37:40,844 INFO Skipped unavailable listing: https://www.ebay.com/itm/156180801522
+2026-06-18 02:37:44,125 INFO Accepted 70/500: https://www.ebay.com/itm/156460925059
+2026-06-18 02:37:48,609 INFO Accepted 71/500: https://www.ebay.com/itm/227290773013
+2026-06-18 02:37:52,709 INFO Accepted 72/500: https://www.ebay.com/itm/156738787078
+2026-06-18 02:37:56,625 INFO Accepted 73/500: https://www.ebay.com/itm/166290623773
+2026-06-18 02:38:01,173 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/404286969492
+2026-06-18 02:38:05,207 INFO Accepted 74/500: https://www.ebay.com/itm/267605653806
+2026-06-18 02:38:09,518 INFO Accepted 75/500: https://www.ebay.com/itm/389771642738
+2026-06-18 02:38:14,171 INFO Accepted 76/500: https://www.ebay.com/splashui/challenge
+2026-06-18 02:38:19,362 INFO Accepted 77/500: https://www.ebay.com/itm/177552113388
+2026-06-18 02:38:23,506 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/168409589099
+2026-06-18 02:38:27,452 INFO Accepted 78/500: https://www.ebay.com/itm/156763383190
+2026-06-18 02:38:31,501 INFO Accepted 79/500: https://www.ebay.com/itm/168348697898
+2026-06-18 02:38:36,090 INFO Accepted 80/500: https://www.ebay.com/itm/227270251741
+2026-06-18 02:38:40,711 INFO Accepted 81/500: https://www.ebay.com/itm/187716085227
+2026-06-18 02:38:45,400 INFO Accepted 82/500: https://www.ebay.com/itm/205830358287
+2026-06-18 02:38:50,384 INFO Accepted 83/500: https://www.ebay.com/itm/336065056270
+2026-06-18 02:38:54,516 INFO Accepted 84/500: https://www.ebay.com/itm/800156464880
+2026-06-18 02:38:58,528 INFO Accepted 85/500: https://www.ebay.com/itm/157263651862
+2026-06-18 02:39:02,984 INFO Accepted 86/500: https://www.ebay.com/itm/177552580503
+2026-06-18 02:39:08,069 INFO Accepted 87/500: https://www.ebay.com/itm/405098599824
+2026-06-18 02:39:12,731 INFO Accepted 88/500: https://www.ebay.com/itm/389860361630
+2026-06-18 02:39:18,167 INFO Accepted 89/500: https://www.ebay.com/itm/157624423263
+2026-06-18 02:39:23,384 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/405847123592
+2026-06-18 02:39:26,967 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/177552109054
+2026-06-18 02:39:31,252 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/405453645442
+2026-06-18 02:39:34,469 INFO Accepted 90/500: https://www.ebay.com/itm/225124445888
+2026-06-18 02:39:39,201 INFO Accepted 91/500: https://www.ebay.com/itm/177552061871
+2026-06-18 02:39:43,348 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/177552135045
+2026-06-18 02:39:47,337 INFO Accepted 92/500: https://www.ebay.com/itm/267637434268
+2026-06-18 02:39:52,002 INFO Accepted 93/500: https://www.ebay.com/itm/255513065520
+2026-06-18 02:39:56,717 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326859196111
+2026-06-18 02:39:59,641 INFO Accepted 94/500: https://www.ebay.com/itm/317101331745
+2026-06-18 02:40:03,439 INFO Accepted 95/500: https://www.ebay.com/itm/405093136990
+2026-06-18 02:40:08,167 INFO Accepted 96/500: https://www.ebay.com/itm/326289756311
+2026-06-18 02:40:13,619 INFO Accepted 97/500: https://www.ebay.com/itm/267605653632
+2026-06-18 02:40:18,217 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289756396
+2026-06-18 02:40:21,392 INFO Accepted 98/500: https://www.ebay.com/itm/156037916441
+2026-06-18 02:40:25,150 INFO Accepted 99/500: https://www.ebay.com/itm/177535970625
+2026-06-18 02:40:29,465 INFO Accepted 100/500: https://www.ebay.com/itm/166290633355
+2026-06-18 02:40:34,009 INFO Accepted 101/500: https://www.ebay.com/itm/157701670107
+2026-06-18 02:40:39,439 INFO Accepted 102/500: https://www.ebay.com/itm/267635569259
+2026-06-18 02:40:44,211 INFO Accepted 103/500: https://www.ebay.com/itm/157618403811
+2026-06-18 02:40:49,702 INFO Accepted 104/500: https://www.ebay.com/itm/135514810475
+2026-06-18 02:40:53,530 INFO Accepted 105/500: https://www.ebay.com/itm/389118323237
+2026-06-18 02:40:57,980 INFO Accepted 106/500: https://www.ebay.com/itm/156037912770
+2026-06-18 02:41:03,557 INFO Accepted 107/500: https://www.ebay.com/itm/267637434286
+2026-06-18 02:41:08,048 INFO Accepted 108/500: https://www.ebay.com/itm/157614531107
+2026-06-18 02:41:12,373 INFO Accepted 109/500: https://www.ebay.com/itm/157528813194
+2026-06-18 02:41:17,181 INFO Accepted 110/500: https://www.ebay.com/splashui/challenge
+2026-06-18 02:41:21,895 INFO Accepted 111/500: https://www.ebay.com/itm/156986283294
+2026-06-18 02:41:26,549 INFO Accepted 112/500: https://www.ebay.com/itm/326289756236
+2026-06-18 02:41:30,412 INFO Accepted 113/500: https://www.ebay.com/itm/227275614103
+2026-06-18 02:41:34,073 INFO Accepted 114/500: https://www.ebay.com/itm/157669895195
+2026-06-18 02:41:38,744 INFO Skipped fewer than 3 images: https://www.ebay.com/itm/388394321217
+2026-06-18 02:41:42,478 INFO Accepted 115/500: https://www.ebay.com/itm/157355086676
+2026-06-18 02:41:47,885 INFO Accepted 116/500: https://www.ebay.com/itm/266958545224
+2026-06-18 02:41:52,786 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289756202
+2026-06-18 02:41:56,174 INFO Accepted 117/500: https://www.ebay.com/itm/156986283036
+2026-06-18 02:42:00,268 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289757456
+2026-06-18 02:42:03,572 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289761058
+2026-06-18 02:42:07,571 INFO Accepted 118/500: https://www.ebay.com/itm/405315463906
+2026-06-18 02:42:12,763 INFO Accepted 119/500: https://www.ebay.com/itm/157746562161
+2026-06-18 02:42:18,076 INFO Accepted 120/500: https://www.ebay.com/itm/156474008094
+2026-06-18 02:42:23,793 INFO Accepted 121/500: https://www.ebay.com/itm/326289757526
+2026-06-18 02:42:28,912 INFO Accepted 122/500: https://www.ebay.com/itm/156474014014
+2026-06-18 02:42:32,983 INFO Accepted 123/500: https://www.ebay.com/itm/335169367235
+2026-06-18 02:42:37,963 INFO Accepted 124/500: https://www.ebay.com/itm/157618366032
+2026-06-18 02:42:42,909 INFO Accepted 125/500: https://www.ebay.com/itm/177552293117
+2026-06-18 02:42:47,411 INFO Accepted 126/500: https://www.ebay.com/itm/157547354187
+2026-06-18 02:42:52,154 INFO Accepted 127/500: https://www.ebay.com/itm/406104987818
+2026-06-18 02:42:56,330 INFO Accepted 128/500: https://www.ebay.com/itm/198426664543
+2026-06-18 02:43:01,257 INFO Accepted 129/500: https://www.ebay.com/itm/325842187216
+2026-06-18 02:43:06,413 INFO Accepted 130/500: https://www.ebay.com/itm/327208587801
+2026-06-18 02:43:10,870 INFO Accepted 131/500: https://www.ebay.com/itm/206340191844
+2026-06-18 02:43:16,498 INFO Accepted 132/500: https://www.ebay.com/itm/187715816022
+2026-06-18 02:43:20,615 INFO Accepted 133/500: https://www.ebay.com/itm/326289756406
+2026-06-18 02:43:24,346 INFO Accepted 134/500: https://www.ebay.com/itm/800156460341
+2026-06-18 02:43:27,729 INFO Accepted 135/500: https://www.ebay.com/itm/401523769094
+2026-06-18 02:43:32,593 INFO Accepted 136/500: https://www.ebay.com/itm/326289756304
+2026-06-18 02:43:37,622 INFO Accepted 137/500: https://www.ebay.com/itm/146115217446
+2026-06-18 02:43:41,521 INFO Skipped unavailable listing: https://www.ebay.com/itm/264466647729
+2026-06-18 02:43:44,796 INFO Accepted 138/500: https://www.ebay.com/itm/157263666265
+2026-06-18 02:43:50,028 INFO Accepted 139/500: https://www.ebay.com/itm/151601321091
+2026-06-18 02:43:55,465 INFO Accepted 140/500: https://www.ebay.com/itm/326289756239
+2026-06-18 02:44:00,515 INFO Accepted 141/500: https://www.ebay.com/itm/198389760260
+2026-06-18 02:44:04,503 INFO Accepted 142/500: https://www.ebay.com/itm/157959503563
+2026-06-18 02:44:09,211 INFO Accepted 143/500: https://www.ebay.com/itm/326289756218
+2026-06-18 02:44:14,103 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289756351
+2026-06-18 02:44:17,594 INFO Accepted 144/500: https://www.ebay.com/itm/326289756302
+2026-06-18 02:44:22,051 INFO Accepted 145/500: https://www.ebay.com/splashui/challenge
+2026-06-18 02:44:26,852 INFO Accepted 146/500: https://www.ebay.com/itm/154573972854
+2026-06-18 02:44:30,835 INFO Accepted 147/500: https://www.ebay.com/itm/326289757522
+2026-06-18 02:44:35,001 INFO Accepted 148/500: https://www.ebay.com/itm/326289756339
+2026-06-18 02:44:39,963 INFO Accepted 149/500: https://www.ebay.com/itm/167898518683
+2026-06-18 02:44:44,330 INFO Accepted 150/500: https://www.ebay.com/itm/206294638483
+2026-06-18 02:44:48,283 INFO Accepted 151/500: https://www.ebay.com/itm/305738239198
+2026-06-18 02:44:52,946 INFO Accepted 152/500: https://www.ebay.com/itm/327150247188
+2026-06-18 02:44:58,563 INFO Accepted 153/500: https://www.ebay.com/itm/397021878784
+2026-06-18 02:45:03,341 INFO Accepted 154/500: https://www.ebay.com/itm/166923903907
+2026-06-18 02:45:07,596 INFO Accepted 155/500: https://www.ebay.com/itm/326506466450
+2026-06-18 02:45:12,687 INFO Accepted 156/500: https://www.ebay.com/itm/267635569260
+2026-06-18 02:45:17,263 INFO Accepted 157/500: https://www.ebay.com/itm/326289756400
+2026-06-18 02:45:21,651 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289756208
+2026-06-18 02:45:25,395 INFO Accepted 158/500: https://www.ebay.com/itm/154132006500
+2026-06-18 02:45:30,779 INFO Accepted 159/500: https://www.ebay.com/itm/198421915335
+2026-06-18 02:45:35,900 INFO Accepted 160/500: https://www.ebay.com/itm/327185792099
+2026-06-18 02:45:39,415 INFO Accepted 161/500: https://www.ebay.com/itm/267628288190
+2026-06-18 02:45:43,526 INFO Accepted 162/500: https://www.ebay.com/itm/267623177386
+2026-06-18 02:45:48,545 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/133322730694
+2026-06-18 02:45:52,359 INFO Accepted 163/500: https://www.ebay.com/itm/336472411126
+2026-06-18 02:45:56,214 INFO Accepted 164/500: https://www.ebay.com/itm/267623177385
+2026-06-18 02:46:00,259 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289762254
+2026-06-18 02:46:03,445 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289756366
+2026-06-18 02:46:08,049 INFO Accepted 165/500: https://www.ebay.com/itm/198375987696
+2026-06-18 02:46:12,923 INFO Accepted 166/500: https://www.ebay.com/itm/326289757515
+2026-06-18 02:46:18,221 INFO Accepted 167/500: https://www.ebay.com/itm/227261525572
+2026-06-18 02:46:23,497 INFO Accepted 168/500: https://www.ebay.com/itm/147139586045
+2026-06-18 02:46:27,193 INFO Accepted 169/500: https://www.ebay.com/itm/206312781475
+2026-06-18 02:46:31,731 INFO Accepted 170/500: https://www.ebay.com/itm/326289756315
+2026-06-18 02:46:35,544 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289756359
+2026-06-18 02:46:38,866 INFO Accepted 171/500: https://www.ebay.com/itm/267182070264
+2026-06-18 02:46:43,608 INFO Accepted 172/500: https://www.ebay.com/itm/206309014205
+2026-06-18 02:46:47,736 INFO Accepted 173/500: https://www.ebay.com/itm/326289756340
+2026-06-18 02:46:52,614 INFO Accepted 174/500: https://www.ebay.com/itm/267499611617
+2026-06-18 02:46:57,714 INFO Accepted 175/500: https://www.ebay.com/itm/206309015567
+2026-06-18 02:47:02,112 INFO Accepted 176/500: https://www.ebay.com/itm/206351118229
+2026-06-18 02:47:06,079 INFO Accepted 177/500: https://www.ebay.com/itm/206340191848
+2026-06-18 02:47:11,377 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/135292687503
+2026-06-18 02:47:15,529 INFO Accepted 178/500: https://www.ebay.com/itm/267133714521
+2026-06-18 02:47:19,441 INFO Accepted 179/500: https://www.ebay.com/itm/327185790443
+2026-06-18 02:47:23,299 INFO Accepted 180/500: https://www.ebay.com/splashui/challenge
+2026-06-18 02:47:27,862 INFO Accepted 181/500: https://www.ebay.com/itm/198414607305
+2026-06-18 02:47:32,536 INFO Accepted 182/500: https://www.ebay.com/itm/7193355344
+2026-06-18 02:47:37,109 INFO Accepted 183/500: https://www.ebay.com/itm/116782597362
+2026-06-18 02:47:42,561 INFO Accepted 184/500: https://www.ebay.com/itm/198407501635
+2026-06-18 02:47:46,258 INFO Accepted 185/500: https://www.ebay.com/itm/266288742915
+2026-06-18 02:47:50,759 INFO Accepted 186/500: https://www.ebay.com/itm/116782598175
+2026-06-18 02:47:54,960 INFO Accepted 187/500: https://www.ebay.com/itm/206294638197
+2026-06-18 02:47:58,618 INFO Accepted 188/500: https://www.ebay.com/itm/267635569257
+2026-06-18 02:48:03,910 INFO Accepted 189/500: https://www.ebay.com/itm/386740002171
+2026-06-18 02:48:07,685 INFO Accepted 190/500: https://www.ebay.com/itm/336092550369
+2026-06-18 02:48:12,844 INFO Accepted 191/500: https://www.ebay.com/itm/143637563650
+2026-06-18 02:48:17,291 INFO Skipped missing description: https://www.ebay.com/itm/300354399233
+2026-06-18 02:48:21,564 INFO Accepted 192/500: https://www.ebay.com/itm/206309013675
+2026-06-18 02:48:26,209 INFO Accepted 193/500: https://www.ebay.com/itm/196053489059
+2026-06-18 02:48:31,059 INFO Accepted 194/500: https://www.ebay.com/itm/266044998044
+2026-06-18 02:48:35,593 INFO Accepted 195/500: https://www.ebay.com/itm/134806293449
+2026-06-18 02:48:40,905 INFO Accepted 196/500: https://www.ebay.com/itm/388197082327
+2026-06-18 02:48:45,126 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/357940289671
+2026-06-18 02:48:48,069 INFO Accepted 197/500: https://www.ebay.com/itm/388211674636
+2026-06-18 02:48:52,742 INFO Accepted 198/500: https://www.ebay.com/itm/157898102210
+2026-06-18 02:48:57,276 INFO Accepted 199/500: https://www.ebay.com/itm/387404010984
+2026-06-18 02:49:00,604 INFO Skipped unavailable listing: https://www.ebay.com/itm/236398262616
+2026-06-18 02:49:03,705 INFO Accepted 200/500: https://www.ebay.com/itm/376490857758
+2026-06-18 02:49:04,614 INFO Searching query='taxidermy' page=3
+2026-06-18 02:49:08,896 INFO Found 0 fresh candidate listings
+2026-06-18 02:49:08,896 INFO Searching query='taxidermy' page=4
+2026-06-18 02:49:13,144 INFO Found 0 fresh candidate listings
+2026-06-18 02:49:13,144 INFO Searching query='taxidermy mount' page=1
+2026-06-18 02:49:16,099 INFO Found 0 fresh candidate listings
+2026-06-18 02:49:16,099 INFO Searching query='taxidermy mount' page=2
+2026-06-18 02:49:19,800 INFO Found 0 fresh candidate listings
+2026-06-18 02:49:19,800 INFO Searching query='taxidermy rug' page=1
+2026-06-18 02:49:22,692 INFO Found 0 fresh candidate listings
+2026-06-18 02:49:22,693 INFO Searching query='taxidermy rug' page=2
+2026-06-18 02:49:26,703 INFO Found 0 fresh candidate listings
+2026-06-18 02:49:26,703 INFO Searching query='taxidermy skull' page=1
+2026-06-18 02:49:29,701 INFO Found 0 fresh candidate listings
+2026-06-18 02:49:29,701 INFO Searching query='taxidermy skull' page=2
+2026-06-18 02:49:32,829 INFO Found 0 fresh candidate listings
+2026-06-18 02:49:32,830 INFO Searching query='taxidermy bird' page=1
+2026-06-18 02:49:35,918 INFO Found 0 fresh candidate listings
+2026-06-18 02:49:35,919 INFO Searching query='taxidermy bird' page=2
+2026-06-18 02:49:38,524 INFO Found 0 fresh candidate listings
+2026-06-18 02:49:38,524 INFO Searching query='taxidermy fish' page=1
+2026-06-18 02:49:41,031 INFO Found 0 fresh candidate listings
+2026-06-18 02:49:41,031 INFO Searching query='taxidermy fish' page=2
+2026-06-18 02:49:43,879 INFO Found 0 fresh candidate listings
+2026-06-18 02:49:43,879 INFO Searching query='taxidermy deer' page=1
+2026-06-18 02:49:47,012 INFO Found 0 fresh candidate listings
+2026-06-18 02:49:47,012 INFO Searching query='taxidermy deer' page=2
+2026-06-18 02:49:51,370 INFO Found 0 fresh candidate listings
+2026-06-18 02:49:51,370 INFO Searching query='taxidermy bear' page=1
+2026-06-18 02:49:54,718 INFO Found 0 fresh candidate listings
+2026-06-18 02:49:54,718 INFO Searching query='taxidermy bear' page=2
+2026-06-18 02:49:59,015 INFO Found 0 fresh candidate listings
+2026-06-18 02:49:59,016 INFO Searching query='taxidermy coyote' page=1
+2026-06-18 02:50:02,873 INFO Found 0 fresh candidate listings
+2026-06-18 02:50:02,873 INFO Searching query='taxidermy coyote' page=2
+2026-06-18 02:50:05,316 INFO Found 0 fresh candidate listings
+2026-06-18 02:50:05,317 INFO Searching query='taxidermy bobcat' page=1
+2026-06-18 02:50:08,708 INFO Found 0 fresh candidate listings
+2026-06-18 02:50:08,708 INFO Searching query='taxidermy bobcat' page=2
+2026-06-18 02:50:11,675 INFO Found 0 fresh candidate listings
+2026-06-18 02:50:11,675 INFO Searching query='taxidermy fox' page=1
+2026-06-18 02:50:14,467 INFO Found 0 fresh candidate listings
+2026-06-18 02:50:14,467 INFO Searching query='taxidermy fox' page=2
+2026-06-18 02:50:17,305 INFO Found 0 fresh candidate listings
+2026-06-18 02:50:17,306 INFO Searching query='taxidermy moose' page=1
+2026-06-18 02:50:20,258 INFO Found 0 fresh candidate listings
+2026-06-18 02:50:20,258 INFO Searching query='taxidermy moose' page=2
+2026-06-18 02:50:23,980 INFO Found 0 fresh candidate listings
+2026-06-18 02:50:23,980 INFO Searching query='taxidermy elk' page=1
+2026-06-18 02:50:26,482 INFO Found 0 fresh candidate listings
+2026-06-18 02:50:26,482 INFO Searching query='taxidermy elk' page=2
+2026-06-18 02:50:30,191 INFO Found 0 fresh candidate listings
+2026-06-18 02:50:30,191 INFO Searching query='taxidermy shoulder mount' page=1
+2026-06-18 02:50:33,801 INFO Found 0 fresh candidate listings
+2026-06-18 02:50:33,801 INFO Searching query='taxidermy shoulder mount' page=2
+2026-06-18 02:50:37,717 INFO Found 0 fresh candidate listings
+2026-06-18 02:50:37,718 INFO Searching query='taxidermy full body' page=1
+2026-06-18 02:50:41,822 INFO Found 195 fresh candidate listings
+2026-06-18 02:50:45,469 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/157756899086
+2026-06-18 02:50:48,665 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/358670270594
+2026-06-18 02:50:51,807 INFO Accepted 201/500: https://www.ebay.com/itm/327179707407
+2026-06-18 02:50:55,680 INFO Skipped unavailable listing: https://www.ebay.com/itm/157952869326
+2026-06-18 02:50:59,677 INFO Accepted 202/500: https://www.ebay.com/itm/137394109313
+2026-06-18 02:51:04,403 INFO Accepted 203/500: https://www.ebay.com/itm/306957334752
+2026-06-18 02:51:08,951 INFO Accepted 204/500: https://www.ebay.com/itm/227163392198
+2026-06-18 02:51:14,136 INFO Accepted 205/500: https://www.ebay.com/itm/318421989183
+2026-06-18 02:51:20,107 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178179983282
+2026-06-18 02:51:24,198 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178002818887
+2026-06-18 02:51:27,385 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/196966870397
+2026-06-18 02:51:30,707 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/196966877020
+2026-06-18 02:51:33,751 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/257134111886
+2026-06-18 02:51:37,752 INFO Skipped unavailable listing: https://www.ebay.com/itm/227267145524
+2026-06-18 02:51:41,542 INFO Accepted 206/500: https://www.ebay.com/itm/306700811927
+2026-06-18 02:51:45,479 INFO Accepted 207/500: https://www.ebay.com/itm/137107412734
+2026-06-18 02:51:49,963 INFO Accepted 208/500: https://www.ebay.com/itm/336135329057
+2026-06-18 02:51:54,500 INFO Skipped unavailable listing: https://www.ebay.com/itm/287259017861
+2026-06-18 02:51:58,377 INFO Accepted 209/500: https://www.ebay.com/itm/800042756972
+2026-06-18 02:52:03,896 INFO Accepted 210/500: https://www.ebay.com/itm/389921235452
+2026-06-18 02:52:07,874 INFO Accepted 211/500: https://www.ebay.com/itm/377235943250
+2026-06-18 02:52:12,697 INFO Accepted 212/500: https://www.ebay.com/itm/316078589756
+2026-06-18 02:52:17,365 INFO Accepted 213/500: https://www.ebay.com/itm/136850205746
+2026-06-18 02:52:21,728 INFO Accepted 214/500: https://www.ebay.com/itm/236129584598
+2026-06-18 02:52:26,577 INFO Accepted 215/500: https://www.ebay.com/itm/187565425591
+2026-06-18 02:52:30,560 INFO Accepted 216/500: https://www.ebay.com/itm/389388368983
+2026-06-18 02:52:35,925 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/257301139127
+2026-06-18 02:52:40,074 INFO Accepted 217/500: https://www.ebay.com/itm/306820997292
+2026-06-18 02:52:44,718 INFO Skipped unavailable listing: https://www.ebay.com/itm/116411448180
+2026-06-18 02:52:49,180 INFO Accepted 218/500: https://www.ebay.com/itm/137105463330
+2026-06-18 02:52:54,468 INFO Accepted 219/500: https://www.ebay.com/itm/800040994317
+2026-06-18 02:52:59,488 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/198104339427
+2026-06-18 02:53:04,004 INFO Accepted 220/500: https://www.ebay.com/itm/306736201165
+2026-06-18 02:53:08,498 INFO Accepted 221/500: https://www.ebay.com/itm/336510042748
+2026-06-18 02:53:12,342 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/397878810290
+2026-06-18 02:53:15,795 INFO Accepted 222/500: https://www.ebay.com/itm/365192079497
+2026-06-18 02:53:20,976 INFO Accepted 223/500: https://www.ebay.com/itm/267234155225
+2026-06-18 02:53:24,920 INFO Accepted 224/500: https://www.ebay.com/itm/236838972005
+2026-06-18 02:53:29,989 INFO Accepted 225/500: https://www.ebay.com/splashui/challenge
+2026-06-18 02:53:35,509 INFO Accepted 226/500: https://www.ebay.com/itm/398016474350
+2026-06-18 02:53:39,593 INFO Accepted 227/500: https://www.ebay.com/itm/136827493554
+2026-06-18 02:53:44,225 INFO Accepted 228/500: https://www.ebay.com/itm/336437483336
+2026-06-18 02:53:49,043 INFO Accepted 229/500: https://www.ebay.com/itm/397192809494
+2026-06-18 02:53:54,127 INFO Accepted 230/500: https://www.ebay.com/itm/196579471312
+2026-06-18 02:53:58,207 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/358684222550
+2026-06-18 02:54:02,200 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/317971924171
+2026-06-18 02:54:06,690 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/264859077311
+2026-06-18 02:54:10,410 INFO Accepted 231/500: https://www.ebay.com/itm/406896054277
+2026-06-18 02:54:14,346 INFO Accepted 232/500: https://www.ebay.com/itm/125857694886
+2026-06-18 02:54:19,628 INFO Accepted 233/500: https://www.ebay.com/itm/267493666200
+2026-06-18 02:54:23,950 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/365288243274
+2026-06-18 02:54:28,395 INFO Accepted 234/500: https://www.ebay.com/itm/178203735359
+2026-06-18 02:54:31,855 INFO Accepted 235/500: https://www.ebay.com/itm/125665127294
+2026-06-18 02:54:36,436 INFO Accepted 236/500: https://www.ebay.com/itm/386844961415
+2026-06-18 02:54:41,461 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/317971963097
+2026-06-18 02:54:45,261 INFO Accepted 237/500: https://www.ebay.com/itm/126444250589
+2026-06-18 02:54:49,991 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/317971995116
+2026-06-18 02:54:52,948 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178055761575
+2026-06-18 02:54:56,347 INFO Accepted 238/500: https://www.ebay.com/itm/389388289197
+2026-06-18 02:55:02,166 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178186554001
+2026-06-18 02:55:05,286 INFO Accepted 239/500: https://www.ebay.com/itm/393543032867
+2026-06-18 02:55:09,799 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178103822699
+2026-06-18 02:55:13,268 INFO Accepted 240/500: https://www.ebay.com/itm/168393476605
+2026-06-18 02:55:18,379 INFO Accepted 241/500: https://www.ebay.com/itm/266120861556
+2026-06-18 02:55:22,667 INFO Accepted 242/500: https://www.ebay.com/itm/167001378767
+2026-06-18 02:55:28,138 INFO Accepted 243/500: https://www.ebay.com/itm/298139765798
+2026-06-18 02:55:32,619 INFO Accepted 244/500: https://www.ebay.com/itm/267128709954
+2026-06-18 02:55:36,738 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/317524008296
+2026-06-18 02:55:41,018 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/317524081533
+2026-06-18 02:55:45,316 INFO Accepted 245/500: https://www.ebay.com/itm/124011881277
+2026-06-18 02:55:49,538 INFO Accepted 246/500: https://www.ebay.com/itm/267493681487
+2026-06-18 02:55:53,251 INFO Accepted 247/500: https://www.ebay.com/itm/800196970951
+2026-06-18 02:55:58,823 INFO Accepted 248/500: https://www.ebay.com/itm/377239119131
+2026-06-18 02:56:04,059 INFO Accepted 249/500: https://www.ebay.com/itm/397300335549
+2026-06-18 02:56:09,252 INFO Accepted 250/500: https://www.ebay.com/itm/286495653913
+2026-06-18 02:56:13,939 INFO Accepted 251/500: https://www.ebay.com/itm/318406322215
+2026-06-18 02:56:17,825 INFO Accepted 252/500: https://www.ebay.com/itm/396199389131
+2026-06-18 02:56:21,789 INFO Accepted 253/500: https://www.ebay.com/itm/257142006014
+2026-06-18 02:56:26,144 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178204980079
+2026-06-18 02:56:29,497 INFO Accepted 254/500: https://www.ebay.com/itm/265923099809
+2026-06-18 02:56:34,031 INFO Accepted 255/500: https://www.ebay.com/splashui/challenge
+2026-06-18 02:56:38,222 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/317524072526
+2026-06-18 02:56:42,352 INFO Accepted 256/500: https://www.ebay.com/itm/256800272552
+2026-06-18 02:56:47,358 INFO Accepted 257/500: https://www.ebay.com/itm/168269625295
+2026-06-18 02:56:51,162 INFO Accepted 258/500: https://www.ebay.com/itm/407004253712
+2026-06-18 02:56:55,191 INFO Accepted 259/500: https://www.ebay.com/itm/285354360159
+2026-06-18 02:56:59,513 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/297038403561
+2026-06-18 02:57:03,155 INFO Accepted 260/500: https://www.ebay.com/itm/325645541874
+2026-06-18 02:57:08,273 INFO Accepted 261/500: https://www.ebay.com/itm/397300237982
+2026-06-18 02:57:13,593 INFO Accepted 262/500: https://www.ebay.com/itm/394128130548
+2026-06-18 02:57:18,670 INFO Accepted 263/500: https://www.ebay.com/itm/397925388079
+2026-06-18 02:57:23,664 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/317524022326
+2026-06-18 02:57:28,102 INFO Accepted 264/500: https://www.ebay.com/itm/317524059610
+2026-06-18 02:57:33,539 INFO Accepted 265/500: https://www.ebay.com/itm/397322476767
+2026-06-18 02:57:37,383 INFO Accepted 266/500: https://www.ebay.com/itm/196723531328
+2026-06-18 02:57:42,110 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178028496966
+2026-06-18 02:57:46,189 INFO Accepted 267/500: https://www.ebay.com/itm/287388037177
+2026-06-18 02:57:50,029 INFO Accepted 268/500: https://www.ebay.com/itm/125874849802
+2026-06-18 02:57:55,491 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/297038403571
+2026-06-18 02:57:59,084 INFO Accepted 269/500: https://www.ebay.com/itm/126444124808
+2026-06-18 02:58:04,692 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/297038403618
+2026-06-18 02:58:08,814 INFO Accepted 270/500: https://www.ebay.com/itm/358608974966
+2026-06-18 02:58:14,013 INFO Accepted 271/500: https://www.ebay.com/itm/318022007376
+2026-06-18 02:58:18,312 INFO Accepted 272/500: https://www.ebay.com/itm/313904118944
+2026-06-18 02:58:23,178 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/126380253350
+2026-06-18 02:58:26,659 INFO Accepted 273/500: https://www.ebay.com/itm/297038403326
+2026-06-18 02:58:30,809 INFO Accepted 274/500: https://www.ebay.com/itm/126839109224
+2026-06-18 02:58:35,645 INFO Accepted 275/500: https://www.ebay.com/itm/317317287111
+2026-06-18 02:58:40,496 INFO Accepted 276/500: https://www.ebay.com/itm/324305879597
+2026-06-18 02:58:46,038 INFO Accepted 277/500: https://www.ebay.com/itm/286507182487
+2026-06-18 02:58:50,082 INFO Accepted 278/500: https://www.ebay.com/itm/126845065769
+2026-06-18 02:58:55,170 INFO Accepted 279/500: https://www.ebay.com/itm/165524450145
+2026-06-18 02:58:59,446 INFO Accepted 280/500: https://www.ebay.com/itm/397300239330
+2026-06-18 02:59:04,679 INFO Accepted 281/500: https://www.ebay.com/itm/127771352999
+2026-06-18 02:59:10,255 INFO Accepted 282/500: https://www.ebay.com/itm/313904063433
+2026-06-18 02:59:14,284 INFO Accepted 283/500: https://www.ebay.com/itm/397300334078
+2026-06-18 02:59:18,312 INFO Accepted 284/500: https://www.ebay.com/itm/314780159267
+2026-06-18 02:59:22,559 INFO Accepted 285/500: https://www.ebay.com/itm/126444215452
+2026-06-18 02:59:26,698 INFO Accepted 286/500: https://www.ebay.com/itm/397223458476
+2026-06-18 02:59:30,771 INFO Accepted 287/500: https://www.ebay.com/itm/314147426243
+2026-06-18 02:59:34,975 INFO Accepted 288/500: https://www.ebay.com/itm/324205398290
+2026-06-18 02:59:39,176 INFO Accepted 289/500: https://www.ebay.com/splashui/challenge
+2026-06-18 02:59:42,850 INFO Accepted 290/500: https://www.ebay.com/itm/406053426261
+2026-06-18 02:59:46,441 INFO Accepted 291/500: https://www.ebay.com/itm/297037786710
+2026-06-18 02:59:51,118 INFO Accepted 292/500: https://www.ebay.com/itm/393543016443
+2026-06-18 02:59:55,515 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/126928013768
+2026-06-18 02:59:59,132 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/125704309835
+2026-06-18 03:00:01,975 INFO Accepted 293/500: https://www.ebay.com/itm/236276355118
+2026-06-18 03:00:06,315 INFO Accepted 294/500: https://www.ebay.com/itm/313905470175
+2026-06-18 03:00:11,555 INFO Accepted 295/500: https://www.ebay.com/itm/177641856967
+2026-06-18 03:00:15,258 INFO Accepted 296/500: https://www.ebay.com/itm/314147411737
+2026-06-18 03:00:20,180 INFO Accepted 297/500: https://www.ebay.com/itm/314147460847
+2026-06-18 03:00:24,217 INFO Accepted 298/500: https://www.ebay.com/itm/313909618595
+2026-06-18 03:00:29,515 INFO Accepted 299/500: https://www.ebay.com/itm/313909613793
+2026-06-18 03:00:33,805 INFO Accepted 300/500: https://www.ebay.com/itm/395951073711
+2026-06-18 03:00:37,863 INFO Accepted 301/500: https://www.ebay.com/itm/393791440765
+2026-06-18 03:00:41,963 INFO Accepted 302/500: https://www.ebay.com/itm/394751874557
+2026-06-18 03:00:47,065 INFO Accepted 303/500: https://www.ebay.com/itm/297038403432
+2026-06-18 03:00:51,708 INFO Accepted 304/500: https://www.ebay.com/itm/313909625818
+2026-06-18 03:00:57,314 INFO Accepted 305/500: https://www.ebay.com/itm/314147443862
+2026-06-18 03:01:01,850 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/157582201922
+2026-06-18 03:01:05,221 INFO Accepted 306/500: https://www.ebay.com/itm/313909609818
+2026-06-18 03:01:09,149 INFO Accepted 307/500: https://www.ebay.com/itm/314147438955
+2026-06-18 03:01:13,756 INFO Accepted 308/500: https://www.ebay.com/itm/314147434509
+2026-06-18 03:01:17,692 INFO Accepted 309/500: https://www.ebay.com/itm/314147416852
+2026-06-18 03:01:22,145 INFO Accepted 310/500: https://www.ebay.com/itm/314147440949
+2026-06-18 03:01:26,231 INFO Accepted 311/500: https://www.ebay.com/itm/313909600772
+2026-06-18 03:01:30,513 INFO Accepted 312/500: https://www.ebay.com/itm/236276355240
+2026-06-18 03:01:35,650 INFO Accepted 313/500: https://www.ebay.com/itm/126839093836
+2026-06-18 03:01:40,088 INFO Accepted 314/500: https://www.ebay.com/itm/406975134219
+2026-06-18 03:01:44,833 INFO Accepted 315/500: https://www.ebay.com/itm/313905474398
+2026-06-18 03:01:50,451 INFO Accepted 316/500: https://www.ebay.com/itm/406736369910
+2026-06-18 03:01:54,945 INFO Accepted 317/500: https://www.ebay.com/itm/168276593476
+2026-06-18 03:01:59,249 INFO Accepted 318/500: https://www.ebay.com/itm/314147451552
+2026-06-18 03:02:03,155 INFO Accepted 319/500: https://www.ebay.com/itm/236276355151
+2026-06-18 03:02:07,379 INFO Accepted 320/500: https://www.ebay.com/itm/313909625798
+2026-06-18 03:02:12,979 INFO Accepted 321/500: https://www.ebay.com/itm/317200684026
+2026-06-18 03:02:20,709 INFO Accepted 322/500: https://www.ebay.com/itm/314147463280
+2026-06-18 03:02:25,105 INFO Accepted 323/500: https://www.ebay.com/itm/233427169123
+2026-06-18 03:02:29,229 INFO Accepted 324/500: https://www.ebay.com/itm/314147467975
+2026-06-18 03:02:33,827 INFO Accepted 325/500: https://www.ebay.com/itm/314147465074
+2026-06-18 03:02:37,515 INFO Accepted 326/500: https://www.ebay.com/itm/314147454830
+2026-06-18 03:02:43,618 INFO Skipped price <= 800 or missing: https://www.ebay.com/splashui/challenge
+2026-06-18 03:02:47,315 INFO Accepted 327/500: https://www.ebay.com/itm/313905472673
+2026-06-18 03:02:51,777 INFO Accepted 328/500: https://www.ebay.com/itm/313905473755
+2026-06-18 03:02:56,943 INFO Accepted 329/500: https://www.ebay.com/itm/314147453176
+2026-06-18 03:03:02,617 INFO Accepted 330/500: https://www.ebay.com/itm/313905470917
+2026-06-18 03:03:08,008 INFO Accepted 331/500: https://www.ebay.com/itm/313905461805
+2026-06-18 03:03:12,916 INFO Accepted 332/500: https://www.ebay.com/itm/313909601743
+2026-06-18 03:03:18,484 INFO Accepted 333/500: https://www.ebay.com/itm/313905469492
+2026-06-18 03:03:23,582 INFO Accepted 334/500: https://www.ebay.com/itm/364131528988
+2026-06-18 03:03:28,862 INFO Accepted 335/500: https://www.ebay.com/itm/313904117712
+2026-06-18 03:03:32,923 INFO Accepted 336/500: https://www.ebay.com/itm/313909599044
+2026-06-18 03:03:37,801 INFO Skipped unavailable listing: https://www.ebay.com/itm/403761528284
+2026-06-18 03:03:42,246 INFO Accepted 337/500: https://www.ebay.com/itm/225081055612
+2026-06-18 03:03:47,019 INFO Accepted 338/500: https://www.ebay.com/itm/406947483985
+2026-06-18 03:03:52,061 INFO Accepted 339/500: https://www.ebay.com/itm/406758696284
+2026-06-18 03:03:57,231 INFO Accepted 340/500: https://www.ebay.com/itm/317200624596
+2026-06-18 03:04:01,895 INFO Accepted 341/500: https://www.ebay.com/itm/406947483936
+2026-06-18 03:04:06,237 INFO Accepted 342/500: https://www.ebay.com/itm/177601650383
+2026-06-18 03:04:11,196 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/177839717466
+2026-06-18 03:04:15,642 INFO Accepted 343/500: https://www.ebay.com/itm/177601705518
+2026-06-18 03:04:20,952 INFO Accepted 344/500: https://www.ebay.com/itm/153424222371
+2026-06-18 03:04:25,935 INFO Accepted 345/500: https://www.ebay.com/itm/317784990493
+2026-06-18 03:04:31,930 INFO Accepted 346/500: https://www.ebay.com/itm/206294898649
+2026-06-18 03:04:36,651 INFO Accepted 347/500: https://www.ebay.com/itm/196732545515
+2026-06-18 03:04:41,947 INFO Accepted 348/500: https://www.ebay.com/itm/125704309712
+2026-06-18 03:04:47,162 INFO Accepted 349/500: https://www.ebay.com/itm/297037786699
+2026-06-18 03:04:50,727 INFO Accepted 350/500: https://www.ebay.com/itm/297037804108
+2026-06-18 03:04:54,485 INFO Accepted 351/500: https://www.ebay.com/itm/313905471367
+2026-06-18 03:04:58,068 INFO Accepted 352/500: https://www.ebay.com/itm/313905471914
+2026-06-18 03:05:03,628 INFO Accepted 353/500: https://www.ebay.com/itm/313905458664
+2026-06-18 03:05:09,035 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/177839716954
+2026-06-18 03:05:12,831 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/286349420283
+2026-06-18 03:05:15,917 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178157293529
+2026-06-18 03:05:15,918 INFO Searching query='taxidermy full body' page=2
+2026-06-18 03:05:21,072 INFO Found 1 fresh candidate listings
+2026-06-18 03:05:24,394 INFO Accepted 354/500: https://www.ebay.com/itm/176804423008
+2026-06-18 03:05:25,001 INFO Searching query='taxidermy full body' page=3
+2026-06-18 03:05:28,959 INFO Found 0 fresh candidate listings
+2026-06-18 03:05:28,959 INFO Searching query='taxidermy full body' page=4
+2026-06-18 03:05:34,073 INFO Found 0 fresh candidate listings
+2026-06-18 03:06:24,940 INFO Starting with 354 accepted rows
+2026-06-18 03:06:25,782 INFO Searching query='taxidermy' page=1
+2026-06-18 03:06:27,536 INFO Found 0 fresh candidate listings
+2026-06-18 03:06:27,536 INFO Searching query='taxidermy' page=2
+2026-06-18 03:06:33,134 INFO Found 0 fresh candidate listings
+2026-06-18 03:06:33,134 INFO Searching query='taxidermy mount' page=1
+2026-06-18 03:06:36,386 INFO Found 5 fresh candidate listings
+2026-06-18 03:06:40,980 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/167902444686
+2026-06-18 03:06:44,478 INFO Accepted 355/500: https://www.ebay.com/itm/376922254562
+2026-06-18 03:06:48,809 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/267571253790
+2026-06-18 03:06:53,833 INFO Skipped missing description: https://www.ebay.com/itm/404269899517
+2026-06-18 03:06:58,030 INFO Skipped unavailable listing: https://www.ebay.com/itm/264466647729
+2026-06-18 03:06:58,030 INFO Searching query='taxidermy mount' page=2
+2026-06-18 03:07:00,942 INFO Found 0 fresh candidate listings
+2026-06-18 03:07:00,942 INFO Searching query='taxidermy mount' page=3
+2026-06-18 03:07:04,418 INFO Found 0 fresh candidate listings
+2026-06-18 03:07:04,419 INFO Searching query='taxidermy rug' page=1
+2026-06-18 03:07:08,483 INFO Found 8 fresh candidate listings
+2026-06-18 03:07:12,397 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/227374441386
+2026-06-18 03:07:16,791 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/168420358822
+2026-06-18 03:07:20,400 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/167810742008
+2026-06-18 03:07:24,470 INFO Skipped fewer than 3 images: https://www.ebay.com/itm/388394321217
+2026-06-18 03:07:27,664 INFO Accepted 356/500: https://www.ebay.com/itm/267239143409
+2026-06-18 03:07:31,842 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/135292687503
+2026-06-18 03:07:34,925 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/133322730694
+2026-06-18 03:07:38,591 INFO Skipped missing description: https://www.ebay.com/itm/300354399233
+2026-06-18 03:07:38,592 INFO Searching query='taxidermy rug' page=2
+2026-06-18 03:07:42,428 INFO Found 0 fresh candidate listings
+2026-06-18 03:07:42,429 INFO Searching query='taxidermy rug' page=3
+2026-06-18 03:07:45,851 INFO Found 0 fresh candidate listings
+2026-06-18 03:07:45,851 INFO Searching query='taxidermy skull' page=1
+2026-06-18 03:07:49,456 INFO Found 0 fresh candidate listings
+2026-06-18 03:07:49,456 INFO Searching query='taxidermy skull' page=2
+2026-06-18 03:07:52,919 INFO Found 0 fresh candidate listings
+2026-06-18 03:07:52,919 INFO Searching query='taxidermy bird' page=1
+2026-06-18 03:07:56,363 INFO Found 0 fresh candidate listings
+2026-06-18 03:07:56,363 INFO Searching query='taxidermy bird' page=2
+2026-06-18 03:08:00,339 INFO Found 0 fresh candidate listings
+2026-06-18 03:08:00,339 INFO Searching query='taxidermy fish' page=1
+2026-06-18 03:08:03,591 INFO Found 3 fresh candidate listings
+2026-06-18 03:08:07,042 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/227184577329
+2026-06-18 03:08:10,321 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/177552109054
+2026-06-18 03:08:14,360 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/177552135045
+2026-06-18 03:08:14,360 INFO Searching query='taxidermy fish' page=2
+2026-06-18 03:08:17,007 INFO Found 0 fresh candidate listings
+2026-06-18 03:08:17,010 INFO Searching query='taxidermy fish' page=3
+2026-06-18 03:08:20,836 INFO Found 0 fresh candidate listings
+2026-06-18 03:08:20,836 INFO Searching query='taxidermy deer' page=1
+2026-06-18 03:08:24,665 INFO Found 0 fresh candidate listings
+2026-06-18 03:08:24,665 INFO Searching query='taxidermy deer' page=2
+2026-06-18 03:08:28,074 INFO Found 0 fresh candidate listings
+2026-06-18 03:08:28,074 INFO Searching query='taxidermy bear' page=1
+2026-06-18 03:08:32,685 INFO Found 30 fresh candidate listings
+2026-06-18 03:08:36,280 INFO Skipped unavailable listing: https://www.ebay.com/itm/236398262616
+2026-06-18 03:08:40,029 INFO Skipped unavailable listing: https://www.ebay.com/itm/157394223089
+2026-06-18 03:08:43,341 INFO Skipped unavailable listing: https://www.ebay.com/itm/156180801522
+2026-06-18 03:08:47,711 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/325622474095
+2026-06-18 03:08:51,891 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/187908482059
+2026-06-18 03:08:55,666 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/147320405612
+2026-06-18 03:08:59,813 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/286407008686
+2026-06-18 03:09:03,823 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/157728043617
+2026-06-18 03:09:07,967 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/227138245863
+2026-06-18 03:09:12,662 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/405844923738
+2026-06-18 03:09:16,756 INFO Accepted 357/500: https://www.ebay.com/itm/226905294198
+2026-06-18 03:09:20,978 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/404286969492
+2026-06-18 03:09:23,997 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/168409589099
+2026-06-18 03:09:28,345 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/405847123592
+2026-06-18 03:09:32,862 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/405453645442
+2026-06-18 03:09:36,250 INFO Skipped price <= 800 or missing: https://www.ebay.com/splashui/challenge
+2026-06-18 03:09:39,379 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289756396
+2026-06-18 03:09:42,146 INFO Accepted 358/500: https://www.ebay.com/itm/168297771896
+2026-06-18 03:09:46,992 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/357940289671
+2026-06-18 03:09:50,244 INFO Accepted 359/500: https://www.ebay.com/itm/157897383126
+2026-06-18 03:09:55,641 INFO Accepted 360/500: https://www.ebay.com/itm/326289756212
+2026-06-18 03:10:01,228 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289761058
+2026-06-18 03:10:04,507 INFO Accepted 361/500: https://www.ebay.com/itm/206309017335
+2026-06-18 03:10:08,685 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289756366
+2026-06-18 03:10:12,005 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289756202
+2026-06-18 03:10:16,596 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289757456
+2026-06-18 03:10:20,355 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289756351
+2026-06-18 03:10:24,168 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289756208
+2026-06-18 03:10:27,581 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289762254
+2026-06-18 03:10:30,939 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289756359
+2026-06-18 03:10:30,939 INFO Searching query='taxidermy bear' page=2
+2026-06-18 03:10:34,837 INFO Found 0 fresh candidate listings
+2026-06-18 03:10:34,837 INFO Searching query='taxidermy bear' page=3
+2026-06-18 03:10:38,244 INFO Found 0 fresh candidate listings
+2026-06-18 03:10:38,244 INFO Searching query='taxidermy coyote' page=1
+2026-06-18 03:10:42,748 INFO Found 0 fresh candidate listings
+2026-06-18 03:10:42,748 INFO Searching query='taxidermy coyote' page=2
+2026-06-18 03:10:45,460 INFO Found 0 fresh candidate listings
+2026-06-18 03:10:45,460 INFO Searching query='taxidermy bobcat' page=1
+2026-06-18 03:10:49,003 INFO Found 0 fresh candidate listings
+2026-06-18 03:10:49,004 INFO Searching query='taxidermy bobcat' page=2
+2026-06-18 03:10:52,478 INFO Found 0 fresh candidate listings
+2026-06-18 03:10:52,479 INFO Searching query='taxidermy fox' page=1
+2026-06-18 03:10:55,321 INFO Found 0 fresh candidate listings
+2026-06-18 03:10:55,322 INFO Searching query='taxidermy fox' page=2
+2026-06-18 03:10:58,980 INFO Found 0 fresh candidate listings
+2026-06-18 03:10:58,980 INFO Searching query='taxidermy moose' page=1
+2026-06-18 03:11:02,174 INFO Found 0 fresh candidate listings
+2026-06-18 03:11:02,175 INFO Searching query='taxidermy moose' page=2
+2026-06-18 03:11:06,247 INFO Found 0 fresh candidate listings
+2026-06-18 03:11:06,247 INFO Searching query='taxidermy elk' page=1
+2026-06-18 03:11:09,603 INFO Found 0 fresh candidate listings
+2026-06-18 03:11:09,603 INFO Searching query='taxidermy elk' page=2
+2026-06-18 03:11:13,697 INFO Found 0 fresh candidate listings
+2026-06-18 03:11:13,698 INFO Searching query='taxidermy shoulder mount' page=1
+2026-06-18 03:11:17,379 INFO Found 0 fresh candidate listings
+2026-06-18 03:11:17,379 INFO Searching query='taxidermy shoulder mount' page=2
+2026-06-18 03:11:21,436 INFO Found 0 fresh candidate listings
+2026-06-18 03:11:21,436 INFO Searching query='taxidermy full body' page=1
+2026-06-18 03:11:26,072 INFO Found 196 fresh candidate listings
+2026-06-18 03:11:29,257 INFO Accepted 362/500: https://www.ebay.com/itm/366430598719
+2026-06-18 03:11:33,164 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/358670270594
+2026-06-18 03:11:36,773 INFO Skipped unavailable listing: https://www.ebay.com/itm/157952869326
+2026-06-18 03:11:40,875 INFO Accepted 363/500: https://www.ebay.com/itm/178212161996
+2026-06-18 03:11:45,459 INFO Accepted 364/500: https://www.ebay.com/itm/267697552488
+2026-06-18 03:11:50,656 INFO Accepted 365/500: https://www.ebay.com/itm/256833530830
+2026-06-18 03:11:54,393 INFO Accepted 366/500: https://www.ebay.com/itm/389742216717
+2026-06-18 03:11:57,977 INFO Skipped unavailable listing: https://www.ebay.com/itm/327209364395
+2026-06-18 03:12:01,729 INFO Accepted 367/500: https://www.ebay.com/itm/267515166886
+2026-06-18 03:12:06,671 INFO Accepted 368/500: https://www.ebay.com/itm/117112167616
+2026-06-18 03:12:11,755 INFO Skipped unavailable listing: https://www.ebay.com/itm/227267145524
+2026-06-18 03:12:15,295 INFO Accepted 369/500: https://www.ebay.com/itm/276538963761
+2026-06-18 03:12:19,125 INFO Accepted 370/500: https://www.ebay.com/itm/197037871468
+2026-06-18 03:12:24,076 INFO Accepted 371/500: https://www.ebay.com/itm/125932769736
+2026-06-18 03:12:28,707 INFO Accepted 372/500: https://www.ebay.com/itm/186764887234
+2026-06-18 03:12:32,612 INFO Accepted 373/500: https://www.ebay.com/itm/366430599455
+2026-06-18 03:12:36,248 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/257134111886
+2026-06-18 03:12:40,425 INFO Accepted 374/500: https://www.ebay.com/splashui/challenge
+2026-06-18 03:12:46,163 INFO Accepted 375/500: https://www.ebay.com/itm/236854046977
+2026-06-18 03:12:50,157 INFO Accepted 376/500: https://www.ebay.com/itm/327158570655
+2026-06-18 03:12:55,030 INFO Accepted 377/500: https://www.ebay.com/itm/276019854941
+2026-06-18 03:13:00,354 INFO Accepted 378/500: https://www.ebay.com/itm/177968863882
+2026-06-18 03:13:04,882 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/196966870397
+2026-06-18 03:13:08,326 INFO Skipped unavailable listing: https://www.ebay.com/itm/287259017861
+2026-06-18 03:13:11,178 INFO Accepted 379/500: https://www.ebay.com/itm/389708188677
+2026-06-18 03:13:14,994 INFO Accepted 380/500: https://www.ebay.com/itm/277714377781
+2026-06-18 03:13:19,596 INFO Accepted 381/500: https://www.ebay.com/itm/116411448180
+2026-06-18 03:13:24,216 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178179983282
+2026-06-18 03:13:28,535 INFO Accepted 382/500: https://www.ebay.com/itm/272541050524
+2026-06-18 03:13:32,532 INFO Accepted 383/500: https://www.ebay.com/itm/287374831432
+2026-06-18 03:13:37,970 INFO Accepted 384/500: https://www.ebay.com/itm/287172361880
+2026-06-18 03:13:42,236 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178135878864
+2026-06-18 03:13:46,071 INFO Accepted 385/500: https://www.ebay.com/itm/318216333907
+2026-06-18 03:13:50,659 INFO Accepted 386/500: https://www.ebay.com/itm/287397193733
+2026-06-18 03:13:55,223 INFO Accepted 387/500: https://www.ebay.com/itm/272541050510
+2026-06-18 03:14:00,245 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178002818887
+2026-06-18 03:14:03,938 INFO Accepted 388/500: https://www.ebay.com/itm/298383280889
+2026-06-18 03:14:09,653 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/157318369759
+2026-06-18 03:14:14,212 INFO Accepted 389/500: https://www.ebay.com/itm/275743487709
+2026-06-18 03:14:19,190 INFO Accepted 390/500: https://www.ebay.com/itm/236643180094
+2026-06-18 03:14:24,025 INFO Accepted 391/500: https://www.ebay.com/itm/277714047378
+2026-06-18 03:14:28,192 INFO Accepted 392/500: https://www.ebay.com/itm/318422147253
+2026-06-18 03:14:33,549 INFO Accepted 393/500: https://www.ebay.com/itm/273288687059
+2026-06-18 03:14:38,337 INFO Accepted 394/500: https://www.ebay.com/itm/307003295638
+2026-06-18 03:14:43,391 INFO Accepted 395/500: https://www.ebay.com/itm/277714328614
+2026-06-18 03:14:48,143 INFO Accepted 396/500: https://www.ebay.com/itm/306970311206
+2026-06-18 03:14:51,711 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/397878810290
+2026-06-18 03:14:56,256 INFO Accepted 397/500: https://www.ebay.com/itm/272542723626
+2026-06-18 03:14:59,903 INFO Skipped unavailable listing: https://www.ebay.com/itm/137234774244
+2026-06-18 03:15:04,473 INFO Accepted 398/500: https://www.ebay.com/itm/198366601081
+2026-06-18 03:15:08,795 INFO Accepted 399/500: https://www.ebay.com/itm/168377300228
+2026-06-18 03:15:12,499 INFO Accepted 400/500: https://www.ebay.com/itm/336133897799
+2026-06-18 03:15:17,476 INFO Accepted 401/500: https://www.ebay.com/itm/273108644758
+2026-06-18 03:15:22,625 INFO Accepted 402/500: https://www.ebay.com/itm/125618733903
+2026-06-18 03:15:27,144 INFO Accepted 403/500: https://www.ebay.com/itm/287360841095
+2026-06-18 03:15:32,951 INFO Accepted 404/500: https://www.ebay.com/itm/167497264122
+2026-06-18 03:15:37,021 INFO Accepted 405/500: https://www.ebay.com/itm/306867862999
+2026-06-18 03:15:41,930 INFO Skipped price <= 800 or missing: https://www.ebay.com/splashui/challenge
+2026-06-18 03:15:45,137 INFO Accepted 406/500: https://www.ebay.com/itm/389933222620
+2026-06-18 03:15:50,230 INFO Accepted 407/500: https://www.ebay.com/itm/272542723630
+2026-06-18 03:15:55,436 INFO Accepted 408/500: https://www.ebay.com/itm/273026621777
+2026-06-18 03:16:00,454 INFO Accepted 409/500: https://www.ebay.com/itm/275991665972
+2026-06-18 03:16:05,013 INFO Accepted 410/500: https://www.ebay.com/itm/406965757665
+2026-06-18 03:16:09,841 INFO Accepted 411/500: https://www.ebay.com/itm/116709715609
+2026-06-18 03:16:14,257 INFO Accepted 412/500: https://www.ebay.com/itm/227209517555
+2026-06-18 03:16:19,603 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/167819605761
+2026-06-18 03:16:23,455 INFO Accepted 413/500: https://www.ebay.com/itm/277714468261
+2026-06-18 03:16:28,009 INFO Accepted 414/500: https://www.ebay.com/itm/388195570158
+2026-06-18 03:16:32,563 INFO Accepted 415/500: https://www.ebay.com/itm/273634037983
+2026-06-18 03:16:37,857 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/257301139127
+2026-06-18 03:16:41,144 INFO Skipped unavailable listing: https://www.ebay.com/itm/406921288320
+2026-06-18 03:16:45,168 INFO Accepted 416/500: https://www.ebay.com/itm/127108660499
+2026-06-18 03:16:49,645 INFO Accepted 417/500: https://www.ebay.com/itm/277828633238
+2026-06-18 03:16:54,910 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/226593108036
+2026-06-18 03:16:58,308 INFO Accepted 418/500: https://www.ebay.com/itm/276019854915
+2026-06-18 03:17:03,724 INFO Accepted 419/500: https://www.ebay.com/itm/136707721046
+2026-06-18 03:17:08,545 INFO Accepted 420/500: https://www.ebay.com/itm/397889879475
+2026-06-18 03:17:14,376 INFO Accepted 421/500: https://www.ebay.com/itm/126665853326
+2026-06-18 03:17:19,307 INFO Accepted 422/500: https://www.ebay.com/itm/156321366679
+2026-06-18 03:17:23,518 INFO Accepted 423/500: https://www.ebay.com/itm/800193042774
+2026-06-18 03:17:27,841 INFO Accepted 424/500: https://www.ebay.com/itm/307003310289
+2026-06-18 03:17:32,939 INFO Accepted 425/500: https://www.ebay.com/itm/256670421665
+2026-06-18 03:17:37,483 INFO Accepted 426/500: https://www.ebay.com/itm/236036300536
+2026-06-18 03:17:41,874 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/377178657031
+2026-06-18 03:17:44,892 INFO Accepted 427/500: https://www.ebay.com/itm/275308570952
+2026-06-18 03:17:49,683 INFO Accepted 428/500: https://www.ebay.com/itm/273634031365
+2026-06-18 03:17:55,012 INFO Accepted 429/500: https://www.ebay.com/itm/276019854905
+2026-06-18 03:17:59,390 INFO Accepted 430/500: https://www.ebay.com/itm/137291978895
+2026-06-18 03:18:03,444 INFO Accepted 431/500: https://www.ebay.com/itm/276019854920
+2026-06-18 03:18:08,359 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/365288243274
+2026-06-18 03:18:12,489 INFO Accepted 432/500: https://www.ebay.com/itm/275939299590
+2026-06-18 03:18:16,483 INFO Accepted 433/500: https://www.ebay.com/itm/236835415015
+2026-06-18 03:18:20,175 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/196966877020
+2026-06-18 03:18:23,824 INFO Accepted 434/500: https://www.ebay.com/itm/233777559028
+2026-06-18 03:18:27,815 INFO Accepted 435/500: https://www.ebay.com/itm/406998430250
+2026-06-18 03:18:33,384 INFO Accepted 436/500: https://www.ebay.com/itm/287360870120
+2026-06-18 03:18:37,730 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/317971963097
+2026-06-18 03:18:41,873 INFO Accepted 437/500: https://www.ebay.com/itm/396587202349
+2026-06-18 03:18:47,109 INFO Accepted 438/500: https://www.ebay.com/splashui/challenge
+2026-06-18 03:18:51,772 INFO Accepted 439/500: https://www.ebay.com/itm/155174040103
+2026-06-18 03:18:57,472 INFO Accepted 440/500: https://www.ebay.com/itm/276019882075
+2026-06-18 03:19:01,998 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/198104339427
+2026-06-18 03:19:06,497 INFO Accepted 441/500: https://www.ebay.com/itm/272541050383
+2026-06-18 03:19:10,698 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178103822699
+2026-06-18 03:19:14,977 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/264859077311
+2026-06-18 03:19:19,197 INFO Accepted 442/500: https://www.ebay.com/itm/276942737571
+2026-06-18 03:19:24,143 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/297426513820
+2026-06-18 03:19:27,895 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178114403810
+2026-06-18 03:19:31,607 INFO Accepted 443/500: https://www.ebay.com/itm/375618981420
+2026-06-18 03:19:36,017 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/297426390178
+2026-06-18 03:19:39,705 INFO Accepted 444/500: https://www.ebay.com/itm/168440401702
+2026-06-18 03:19:43,858 INFO Accepted 445/500: https://www.ebay.com/itm/168393441281
+2026-06-18 03:19:48,579 INFO Accepted 446/500: https://www.ebay.com/itm/276019854929
+2026-06-18 03:19:52,771 INFO Accepted 447/500: https://www.ebay.com/itm/227381873913
+2026-06-18 03:19:57,295 INFO Accepted 448/500: https://www.ebay.com/itm/396525419613
+2026-06-18 03:20:02,863 INFO Accepted 449/500: https://www.ebay.com/itm/168456112443
+2026-06-18 03:20:07,558 INFO Accepted 450/500: https://www.ebay.com/itm/318407868619
+2026-06-18 03:20:11,638 INFO Accepted 451/500: https://www.ebay.com/itm/285583431463
+2026-06-18 03:20:17,118 INFO Accepted 452/500: https://www.ebay.com/itm/277714615696
+2026-06-18 03:20:21,691 INFO Accepted 453/500: https://www.ebay.com/itm/277714782715
+2026-06-18 03:20:26,866 INFO Accepted 454/500: https://www.ebay.com/itm/167497263603
+2026-06-18 03:20:31,951 INFO Accepted 455/500: https://www.ebay.com/itm/318448142437
+2026-06-18 03:20:37,122 INFO Accepted 456/500: https://www.ebay.com/itm/205719290548
+2026-06-18 03:20:42,516 INFO Accepted 457/500: https://www.ebay.com/itm/206332986947
+2026-06-18 03:20:47,510 INFO Accepted 458/500: https://www.ebay.com/itm/273108644706
+2026-06-18 03:20:51,751 INFO Accepted 459/500: https://www.ebay.com/itm/800187324266
+2026-06-18 03:20:56,252 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178045002153
+2026-06-18 03:21:00,055 INFO Accepted 460/500: https://www.ebay.com/itm/287275661844
+2026-06-18 03:21:04,737 INFO Accepted 461/500: https://www.ebay.com/itm/273686051821
+2026-06-18 03:21:10,460 INFO Accepted 462/500: https://www.ebay.com/itm/276061365629
+2026-06-18 03:21:15,945 INFO Accepted 463/500: https://www.ebay.com/itm/257300032863
+2026-06-18 03:21:20,103 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/317971995116
+2026-06-18 03:21:22,894 INFO Skipped unavailable listing: https://www.ebay.com/itm/236561347421
+2026-06-18 03:21:27,404 INFO Accepted 464/500: https://www.ebay.com/itm/306981894789
+2026-06-18 03:21:31,713 INFO Accepted 465/500: https://www.ebay.com/itm/226701895043
+2026-06-18 03:21:37,029 INFO Accepted 466/500: https://www.ebay.com/itm/236629282594
+2026-06-18 03:21:40,789 INFO Accepted 467/500: https://www.ebay.com/itm/127355695353
+2026-06-18 03:21:46,214 INFO Accepted 468/500: https://www.ebay.com/itm/276019796463
+2026-06-18 03:21:50,023 INFO Accepted 469/500: https://www.ebay.com/splashui/challenge
+2026-06-18 03:21:54,839 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/336633737992
+2026-06-18 03:21:58,994 INFO Accepted 470/500: https://www.ebay.com/itm/333253745734
+2026-06-18 03:22:03,329 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/297426490142
+2026-06-18 03:22:07,752 INFO Accepted 471/500: https://www.ebay.com/itm/387431346191
+2026-06-18 03:22:11,589 INFO Accepted 472/500: https://www.ebay.com/itm/298405396740
+2026-06-18 03:22:15,907 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178186554001
+2026-06-18 03:22:19,484 INFO Accepted 473/500: https://www.ebay.com/itm/404788586069
+2026-06-18 03:22:23,314 INFO Accepted 474/500: https://www.ebay.com/itm/273941854376
+2026-06-18 03:22:27,958 INFO Accepted 475/500: https://www.ebay.com/itm/273686083918
+2026-06-18 03:22:33,590 INFO Accepted 476/500: https://www.ebay.com/itm/278006712733
+2026-06-18 03:22:38,881 INFO Accepted 477/500: https://www.ebay.com/itm/186428910410
+2026-06-18 03:22:42,729 INFO Accepted 478/500: https://www.ebay.com/itm/387840900954
+2026-06-18 03:22:47,409 INFO Accepted 479/500: https://www.ebay.com/itm/273634057493
+2026-06-18 03:22:51,956 INFO Accepted 480/500: https://www.ebay.com/itm/315927421307
+2026-06-18 03:22:57,203 INFO Accepted 481/500: https://www.ebay.com/itm/317656718937
+2026-06-18 03:23:01,295 INFO Accepted 482/500: https://www.ebay.com/itm/168377295305
+2026-06-18 03:23:06,215 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/365450829114
+2026-06-18 03:23:10,511 INFO Accepted 483/500: https://www.ebay.com/itm/287367003595
+2026-06-18 03:23:15,464 INFO Accepted 484/500: https://www.ebay.com/itm/206297840275
+2026-06-18 03:23:20,371 INFO Accepted 485/500: https://www.ebay.com/itm/273686094744
+2026-06-18 03:23:24,430 INFO Skipped unavailable listing: https://www.ebay.com/itm/236643180309
+2026-06-18 03:23:27,641 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/317524081533
+2026-06-18 03:23:31,851 INFO Accepted 486/500: https://www.ebay.com/itm/176456627257
+2026-06-18 03:23:37,255 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178123236302
+2026-06-18 03:23:40,995 INFO Accepted 487/500: https://www.ebay.com/itm/273108645034
+2026-06-18 03:23:45,830 INFO Accepted 488/500: https://www.ebay.com/itm/315199542433
+2026-06-18 03:23:50,143 INFO Accepted 489/500: https://www.ebay.com/itm/196409298717
+2026-06-18 03:23:54,325 INFO Accepted 490/500: https://www.ebay.com/itm/272541050429
+2026-06-18 03:23:59,274 INFO Accepted 491/500: https://www.ebay.com/itm/357805903587
+2026-06-18 03:24:03,441 INFO Accepted 492/500: https://www.ebay.com/itm/168432921354
+2026-06-18 03:24:08,960 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/317524074197
+2026-06-18 03:24:13,305 INFO Accepted 493/500: https://www.ebay.com/itm/387770951019
+2026-06-18 03:24:17,905 INFO Accepted 494/500: https://www.ebay.com/itm/127909685559
+2026-06-18 03:24:22,253 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178099726019
+2026-06-18 03:24:26,525 INFO Accepted 495/500: https://www.ebay.com/itm/198093398191
+2026-06-18 03:24:30,900 INFO Accepted 496/500: https://www.ebay.com/itm/136368320526
+2026-06-18 03:24:34,972 INFO Accepted 497/500: https://www.ebay.com/itm/335894120581
+2026-06-18 03:24:39,808 INFO Accepted 498/500: https://www.ebay.com/itm/272542723499
+2026-06-18 03:24:44,259 INFO Accepted 499/500: https://www.ebay.com/itm/272542723522
+2026-06-18 03:24:49,125 INFO Accepted 500/500: https://www.ebay.com/itm/297037786825
+2026-06-18 03:25:27,257 INFO Starting with 500 accepted rows
+2026-06-18 03:25:56,412 INFO Starting with 489 accepted rows
+2026-06-18 03:25:56,886 INFO Searching query='taxidermy' page=1
+2026-06-18 03:25:59,363 INFO Found 0 fresh candidate listings
+2026-06-18 03:25:59,364 INFO Searching query='taxidermy' page=2
+2026-06-18 03:32:03,505 INFO Starting with 489 accepted rows
+2026-06-18 03:32:04,311 INFO Searching query='taxidermy' page=1
+2026-06-18 03:32:06,038 INFO Found 0 fresh candidate listings
+2026-06-18 03:32:06,038 INFO Searching query='taxidermy' page=2
+2026-06-18 03:32:14,288 INFO Starting with 489 accepted rows
+2026-06-18 03:32:18,299 INFO Searching query='taxidermy' page=1
+2026-06-18 03:32:23,436 INFO Found 0 fresh candidate listings
+2026-06-18 03:32:23,436 INFO Searching query='taxidermy' page=2
+2026-06-18 03:32:26,786 INFO Found 37 fresh candidate listings
+2026-06-18 03:32:31,349 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/227374441386
+2026-06-18 03:32:34,655 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/167902444686
+2026-06-18 03:32:39,103 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/168420358822
+2026-06-18 03:32:43,706 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/187908482059
+2026-06-18 03:32:47,506 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/267571253790
+2026-06-18 03:32:50,775 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/227184577329
+2026-06-18 03:32:54,805 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/167810742008
+2026-06-18 03:32:58,106 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/325622474095
+2026-06-18 03:33:02,074 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/157728043617
+2026-06-18 03:33:05,189 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/286407008686
+2026-06-18 03:33:10,117 INFO Skipped missing description: https://www.ebay.com/itm/404269899517
+2026-06-18 03:33:13,243 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/405844923738
+2026-06-18 03:33:17,656 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/227138245863
+2026-06-18 03:33:21,292 INFO Skipped unavailable listing: https://www.ebay.com/itm/156180801522
+2026-06-18 03:33:24,486 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/168409589099
+2026-06-18 03:33:27,745 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326859196111
+2026-06-18 03:33:31,130 INFO Skipped unavailable listing: https://www.ebay.com/itm/157394223089
+2026-06-18 03:33:34,723 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/177552109054
+2026-06-18 03:33:37,869 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/177552135045
+2026-06-18 03:33:41,359 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/404286969492
+2026-06-18 03:33:45,599 INFO Skipped fewer than 3 images: https://www.ebay.com/itm/388394321217
+2026-06-18 03:33:50,221 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/405453645442
+2026-06-18 03:33:54,015 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/405847123592
+2026-06-18 03:33:58,368 INFO Skipped unavailable listing: https://www.ebay.com/itm/264466647729
+2026-06-18 03:34:02,405 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/133322730694
+2026-06-18 03:34:07,117 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/135292687503
+2026-06-18 03:34:10,409 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289756396
+2026-06-18 03:34:14,464 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289761058
+2026-06-18 03:34:17,994 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289756202
+2026-06-18 03:34:21,003 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289757456
+2026-06-18 03:34:24,977 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289762254
+2026-06-18 03:34:28,013 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289756351
+2026-06-18 03:34:32,147 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289756359
+2026-06-18 03:34:36,241 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289756208
+2026-06-18 03:34:39,178 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289756366
+2026-06-18 03:34:44,013 INFO Skipped missing description: https://www.ebay.com/itm/300354399233
+2026-06-18 03:34:47,744 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/357940289671
+2026-06-18 03:34:47,744 INFO Searching query='taxidermy' page=3
+2026-06-18 03:34:51,938 INFO Found 1 fresh candidate listings
+2026-06-18 03:34:56,106 INFO Skipped unavailable listing: https://www.ebay.com/itm/236398262616
+2026-06-18 03:34:56,106 INFO Searching query='taxidermy' page=4
+2026-06-18 03:34:59,356 INFO Found 0 fresh candidate listings
+2026-06-18 03:34:59,357 INFO Searching query='taxidermy' page=5
+2026-06-18 03:35:03,434 INFO Found 0 fresh candidate listings
+2026-06-18 03:35:03,434 INFO Searching query='taxidermy mount' page=1
+2026-06-18 03:35:07,081 INFO Found 0 fresh candidate listings
+2026-06-18 03:35:07,082 INFO Searching query='taxidermy mount' page=2
+2026-06-18 03:35:10,161 INFO Found 0 fresh candidate listings
+2026-06-18 03:35:10,162 INFO Searching query='taxidermy rug' page=1
+2026-06-18 03:35:13,999 INFO Found 0 fresh candidate listings
+2026-06-18 03:35:13,999 INFO Searching query='taxidermy rug' page=2
+2026-06-18 03:35:17,226 INFO Found 0 fresh candidate listings
+2026-06-18 03:35:17,227 INFO Searching query='taxidermy skull' page=1
+2026-06-18 03:35:21,157 INFO Found 0 fresh candidate listings
+2026-06-18 03:35:21,157 INFO Searching query='taxidermy skull' page=2
+2026-06-18 03:35:24,517 INFO Found 0 fresh candidate listings
+2026-06-18 03:35:24,518 INFO Searching query='taxidermy bird' page=1
+2026-06-18 03:35:28,199 INFO Found 0 fresh candidate listings
+2026-06-18 03:35:28,199 INFO Searching query='taxidermy bird' page=2
+2026-06-18 03:35:31,902 INFO Found 0 fresh candidate listings
+2026-06-18 03:35:31,902 INFO Searching query='taxidermy fish' page=1
+2026-06-18 03:35:52,060 INFO Starting with 489 accepted rows
+2026-06-18 03:35:52,718 INFO Searching query='taxidermy lion' page=1
+2026-06-18 03:35:55,168 INFO Found 0 fresh candidate listings
+2026-06-18 03:35:55,168 INFO Searching query='taxidermy lion' page=2
+2026-06-18 03:36:37,300 INFO Starting with 489 accepted rows
+2026-06-18 03:36:38,426 INFO Searching query='taxidermy coyote' page=1
+2026-06-18 03:36:40,798 INFO Found 0 fresh candidate listings
+2026-06-18 03:36:40,798 INFO Searching query='taxidermy coyote' page=2
+2026-06-18 03:36:41,992 WARNING Stopping pass because eBay presented an anti-bot or verification page during search.
+2026-06-18 03:38:13,762 INFO Starting with 489 accepted rows
+2026-06-18 03:38:19,459 INFO Skipped missing title: https://www.ebay.com/itm/168420358822
+2026-06-18 03:38:20,490 WARNING Skipped listing because eBay presented an anti-bot or verification page: https://www.ebay.com/itm/227374441386
+2026-06-18 03:38:21,425 WARNING Skipped listing because eBay presented an anti-bot or verification page: https://www.ebay.com/itm/227184577329
+2026-06-18 03:38:26,992 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/187908482059
+2026-06-18 03:38:30,017 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/167902444686
+2026-06-18 03:38:33,540 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/325622474095
+2026-06-18 03:38:36,797 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/286407008686
+2026-06-18 03:38:40,272 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/267571253790
+2026-06-18 03:38:44,853 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/157728043617
+2026-06-18 03:38:48,070 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/167810742008
+2026-06-18 03:38:52,827 INFO Skipped missing description: https://www.ebay.com/itm/404269899517
+2026-06-18 03:38:56,294 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/405844923738
+2026-06-18 03:38:59,538 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/227138245863
+2026-06-18 03:39:03,874 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/404286969492
+2026-06-18 03:39:08,322 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/168409589099
+2026-06-18 03:39:12,491 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/405847123592
+2026-06-18 03:39:16,404 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/177552109054
+2026-06-18 03:39:20,126 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/405453645442
+2026-06-18 03:39:23,722 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/177552135045
+2026-06-18 03:39:28,256 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326859196111
+2026-06-18 03:39:32,598 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289756396
+2026-06-18 03:39:36,429 INFO Skipped fewer than 3 images: https://www.ebay.com/itm/388394321217
+2026-06-18 03:39:40,487 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289756202
+2026-06-18 03:39:43,520 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289757456
+2026-06-18 03:39:47,763 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289761058
+2026-06-18 03:39:52,184 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289756351
+2026-06-18 03:39:55,932 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289756208
+2026-06-18 03:40:00,128 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/133322730694
+2026-06-18 03:40:04,149 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289762254
+2026-06-18 03:40:08,134 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289756366
+2026-06-18 03:40:11,494 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/326289756359
+2026-06-18 03:40:16,012 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/135292687503
+2026-06-18 03:40:19,839 INFO Skipped missing description: https://www.ebay.com/itm/300354399233
+2026-06-18 03:40:23,739 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/357940289671
+2026-06-18 03:40:27,840 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/157756899086
+2026-06-18 03:40:32,032 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/358670270594
+2026-06-18 03:40:35,557 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178179983282
+2026-06-18 03:40:39,440 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178002818887
+2026-06-18 03:40:44,641 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/196966870397
+2026-06-18 03:40:49,402 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/196966877020
+2026-06-18 03:40:52,722 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/257134111886
+2026-06-18 03:40:56,305 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/257301139127
+2026-06-18 03:41:00,422 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/198104339427
+2026-06-18 03:41:04,422 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/397878810290
+2026-06-18 03:41:08,320 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/358684222550
+2026-06-18 03:41:12,319 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/317971924171
+2026-06-18 03:41:17,123 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/264859077311
+2026-06-18 03:41:20,829 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/365288243274
+2026-06-18 03:41:24,842 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/317971963097
+2026-06-18 03:41:25,987 WARNING Skipped listing because eBay presented an anti-bot or verification page: https://www.ebay.com/itm/317971995116
+2026-06-18 03:41:26,815 WARNING Skipped listing because eBay presented an anti-bot or verification page: https://www.ebay.com/itm/178055761575
+2026-06-18 03:41:30,826 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178186554001
+2026-06-18 03:41:34,207 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178103822699
+2026-06-18 03:41:37,401 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/317524008296
+2026-06-18 03:41:42,200 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/317524081533
+2026-06-18 03:41:46,162 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178204980079
+2026-06-18 03:41:49,872 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/317524072526
+2026-06-18 03:41:54,091 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/297038403561
+2026-06-18 03:41:57,004 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/317524022326
+2026-06-18 03:42:00,675 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178028496966
+2026-06-18 03:42:04,661 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/297038403571
+2026-06-18 03:42:07,915 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/297038403618
+2026-06-18 03:42:12,215 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/126380253350
+2026-06-18 03:42:16,457 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/126928013768
+2026-06-18 03:42:19,240 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/125704309835
+2026-06-18 03:42:22,505 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/157582201922
+2026-06-18 03:42:26,097 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/177839717466
+2026-06-18 03:42:29,824 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/177839716954
+2026-06-18 03:42:33,038 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/286349420283
+2026-06-18 03:42:36,879 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178157293529
+2026-06-18 03:42:41,509 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/147320405612
+2026-06-18 03:42:45,163 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178135878864
+2026-06-18 03:42:48,546 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/157318369759
+2026-06-18 03:42:53,520 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/167819605761
+2026-06-18 03:42:57,373 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/226593108036
+2026-06-18 03:43:01,103 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/377178657031
+2026-06-18 03:43:04,188 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/297426513820
+2026-06-18 03:43:08,168 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178114403810
+2026-06-18 03:43:11,760 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/297426390178
+2026-06-18 03:43:15,432 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178045002153
+2026-06-18 03:43:19,123 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/336633737992
+2026-06-18 03:43:23,556 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/297426490142
+2026-06-18 03:43:26,985 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/365450829114
+2026-06-18 03:43:31,292 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178123236302
+2026-06-18 03:43:35,746 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/317524074197
+2026-06-18 03:43:38,856 INFO Skipped price <= 800 or missing: https://www.ebay.com/itm/178099726019
+2026-06-18 03:44:48,575 INFO Starting with 215 accepted rows
+2026-06-18 03:44:50,070 INFO Searching query='taxidermy' page=1
+2026-06-18 03:44:53,628 INFO Found 0 fresh candidate listings
+2026-06-18 03:44:53,628 INFO Searching query='taxidermy' page=2
+2026-06-18 03:44:54,753 WARNING Stopping pass because eBay presented an anti-bot or verification page during search.
